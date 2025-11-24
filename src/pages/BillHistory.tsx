@@ -684,7 +684,7 @@ const BillHistory = () => {
       </Dialog>
 
       {/* Printable Bill - Hidden, only shows when printing */}
-      {selectedBill && billItems.length > 0 && (
+      {isDialogOpen && selectedBill && billItems.length > 0 && (
         <PrintableBill
           customerName={selectedBill.customer_name}
           customerPhone=""
@@ -818,7 +818,7 @@ const BillHistory = () => {
       </Dialog>
 
       {/* Printable Exchange Bill - Hidden, only shows when printing */}
-      {selectedExchange && (
+      {isExchangeDialogOpen && selectedExchange && (
         <PrintableBill
           customerName={selectedExchange.customer_name}
           customerPhone=""
